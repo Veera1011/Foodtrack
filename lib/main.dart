@@ -14,14 +14,7 @@ void main() async {
   if (kIsWeb) {
     await Firebase.initializeApp(
       options: const FirebaseOptions(
-        apiKey: "AIzaSyByUrVnnV0rNyvc1MrFVPcTbIU__DlybzA",
-        authDomain: "sanmarkkamfoodtrack-a0da7.firebaseapp.com",
-        projectId: "sanmarkkamfoodtrack-a0da7",
-        storageBucket: "sanmarkkamfoodtrack-a0da7.firebasestorage.app",
-        messagingSenderId: "804207222477",
-        appId: "1:804207222477:web:b8722fa014e7d027451384",
-        measurementId: "G-KKHGGXY1DS",
-      ),
+       
     );
   } else {
     await Firebase.initializeApp();

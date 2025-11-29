@@ -52,11 +52,5 @@ class DefaultFirebaseOptions {
     }
   }
 
-  static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyAwsDLXqoo6NPApi-Uet8NLBL2kVSD3dLI',
-    appId: '1:804207222477:android:e54c3cc4e6a79c34451384',
-    messagingSenderId: '804207222477',
-    projectId: 'sanmarkkamfoodtrack-a0da7',
-    storageBucket: 'sanmarkkamfoodtrack-a0da7.firebasestorage.app'
-  );
+ 
 }

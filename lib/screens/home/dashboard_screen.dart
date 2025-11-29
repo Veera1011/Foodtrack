@@ -14,6 +14,7 @@ import '../items/month_closing_screen.dart';
 import '../reports/excel_export_screen.dart';
 import '../meals/meal_services_screen.dart';
 import '../products/products_screen.dart';
+import '../reports/share_report_screen.dart';
 
 enum DashboardPeriod { today, thisMonth, thisYear, custom, all }
 
@@ -579,6 +580,19 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                     Navigator.of(context).push(
                       MaterialPageRoute(
                           builder: (_) => const MealServicesScreen()),
+                    );
+                  },
+                ),
+                _buildDrawerItem(
+                  context,
+                  icon: Icons.share_rounded,
+                  title: 'Share Report',
+                  subtitle: 'Share daily reports',
+                  onTap: () {
+                    Navigator.pop(context);
+                    Navigator.of(context).push(
+                      MaterialPageRoute(
+                          builder: (_) => const ShareReportScreen()),
                     );
                   },
                 ),
